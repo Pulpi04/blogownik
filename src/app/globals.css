@@ -31,3 +31,14 @@ input, select, textarea {
 }
 label { display: grid; gap: 4px; font-size: .9rem; color: var(--muted); }
 .error { color: var(--danger); font-size: .85rem; }
+
+.blog-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: 24px;
+}
+.blog-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+@media (max-width: 640px) {
+  .blog-layout { grid-template-columns: minmax(0, 1fr); }
+}
