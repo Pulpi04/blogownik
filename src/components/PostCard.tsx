@@ -17,7 +17,9 @@ export default function PostCard({ post }: { post: Post }) {
       <div className={styles.body}>
         <div className={styles.tags}>
           {post.tags.map((tag) => (
-            <span key={tag} className="tag">{tag}</span>
+            <Link key={tag} href={`/tags/${encodeURIComponent(tag)}`} className="tag">
+              {tag}
+            </Link>
           ))}
         </div>
         <h3 className={styles.title}>
